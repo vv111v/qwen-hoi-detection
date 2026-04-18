@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Logs / experiment tracking
+*.log
+*.tmp
+*.bak
+.cache/
+wandb/
+logs/
+
+# Data / checkpoints
+hico_20160224_det/
+hicodet/hico_20160224_det/
+datasets/
+checkpoints/
+*.pth
+*.pt
+*.safetensors
+
+# Local references
+*.pdf
+*.docx
+*.xlsx

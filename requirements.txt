@@ -1,0 +1,15 @@
+matplotlib
+tqdm
+scipy
+regex
+ftfy
+wandb
+gdown
+numpy
+pillow
+opencv-python
+pyyaml
+timm
+transformers
+accelerate
+peft
